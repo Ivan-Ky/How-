@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg_dark">#121417</color>
+    <color name="card_dark">#1C2026</color>
+    <color name="card_border">#2D333B</color>
+    <color name="bmw_blue">#1C69D4</color>
+    <color name="bmw_blue_dark">#144E9E</color>
+    <color name="text_primary">#F0F3F6</color>
+    <color name="text_secondary">#9AA4B2</color>
+    <color name="status_ok">#2EA043</color>
+    <color name="status_warn">#D29922</color>
+    <color name="status_err">#F85149</color>
+</resources>

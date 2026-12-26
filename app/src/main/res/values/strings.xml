@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMW M-ASK Switcher</string>
+    <string name="title_main">Штатный интерфейс BMW M-ASK</string>
+    <string name="subtitle_main">Teyes Lux One · BMW X3 E83</string>
+    <string name="btn_switch_mask">Переключить на M-ASK</string>
+    <string name="tab_switcher">Переключатель</string>
+    <string name="tab_diagnostics">Диагностика</string>
+</resources>
