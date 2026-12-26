@@ -112,7 +112,8 @@ class SyuToolkitBridge(
             val success = toolkit.transact(txCode, data, reply, 0)
             reply.readException()
             val moduleBinder = reply.readStrongBinder()
-            onLog("getRemoteModule($moduleId): success=$success, binder=${moduleBinder != null}")
+            val modDesc = runCatching { moduleBinder?.interfaceDescriptor }.getOrNull()
+            onLog("getRemoteModule($moduleId): success=$success, binder=${moduleBinder != null}, desc=${modDesc ?: "unknown"}")
             moduleBinder
         } catch (e: Exception) {
             onLog("Ошибка getRemoteModule($moduleId): ${e.javaClass.simpleName}: ${e.message}")
